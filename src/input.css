@@ -1,6 +1,6 @@
 @import "tailwindcss";
 
 @theme {
-    --color-xdark: #111;
+    --color-xdark: #1d2e3c;
     --color-xlight: #fff;
 }
